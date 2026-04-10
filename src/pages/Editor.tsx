@@ -1,6 +1,6 @@
 import { useState, useCallback } from "react";
 import { Button } from "@/components/ui/button";
-import { Download, Loader2, RotateCcw } from "lucide-react";
+import { Download, Loader2, RotateCcw, Sparkles } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import UploadZone from "@/components/UploadZone";
 import BeforeAfterSlider from "@/components/BeforeAfterSlider";
@@ -22,7 +22,6 @@ const Editor = () => {
     setState("processing");
     // Simulate AI processing — replace with n8n webhook call
     setTimeout(() => {
-      // For demo, use same image as "processed"
       setProcessedUrl(originalUrl);
       setState("done");
     }, 3000);
@@ -107,6 +106,3 @@ const Editor = () => {
 };
 
 export default Editor;
-
-// Need Sparkles import
-import { Sparkles } from "lucide-react";
